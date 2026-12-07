@@ -1,0 +1,7 @@
+{
+  "name": "aiexclude-guard",
+  "displayName": "AI Exclude Guard",
+  "description": "Enforces project-level .aiexclude rules (with .gitignore syntax, ask/force_ask prompts, and redirect hints) globally across all workspaces.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Afflya/ai-exclude-guard"
+}
